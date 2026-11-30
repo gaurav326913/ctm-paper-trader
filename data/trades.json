@@ -839,6 +839,10 @@
     {
       "date": "2026-11-27",
       "pnl": 0
+    },
+    {
+      "date": "2026-11-30",
+      "pnl": 0
     }
   ],
   "settings": {
@@ -849,10 +853,17 @@
     "atrTgt": 4.0
   },
   "last_run": {
-    "mode": "morning",
-    "ranAt": "2026-11-28 03:04:37 IST",
-    "pendingBefore": 20,
-    "entered": 0,
-    "blockedReason": "Morning entry run completed using latest available NSE quote near run time."
+    "mode": "evening",
+    "ranAt": "2026-11-30 20:04:51 IST",
+    "marketHealthy": true,
+    "scanHits": 1092,
+    "uniqueSymbols": 818,
+    "candidatesQualified": 117,
+    "queued": 0,
+    "closed": 0,
+    "openPositions": 0,
+    "pendingAfter": 20,
+    "npcFlags": [],
+    "blockedReason": "Evening scan completed. Candidates queued for the next morning entry run."
   }
 }
