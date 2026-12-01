@@ -858,7 +858,7 @@
   },
   "last_run": {
     "mode": "morning",
-    "ranAt": "2026-12-01 08:29:35 IST",
+    "ranAt": "2026-12-02 03:29:00 IST",
     "pendingBefore": 20,
     "entered": 0,
     "blockedReason": "Morning entry run completed using latest available NSE quote near run time."
