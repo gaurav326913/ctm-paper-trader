@@ -875,6 +875,10 @@
     {
       "date": "2026-12-10",
       "pnl": 0
+    },
+    {
+      "date": "2026-12-11",
+      "pnl": 0
     }
   ],
   "settings": {
@@ -886,7 +890,7 @@
   },
   "last_run": {
     "mode": "morning",
-    "ranAt": "2026-12-11 00:28:24 IST",
+    "ranAt": "2026-12-11 11:34:31 IST",
     "pendingBefore": 20,
     "entered": 0,
     "blockedReason": "Morning entry run completed using latest available NSE quote near run time."
