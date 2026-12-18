@@ -899,6 +899,10 @@
     {
       "date": "2026-12-17",
       "pnl": 0
+    },
+    {
+      "date": "2026-12-18",
+      "pnl": 0
     }
   ],
   "settings": {
@@ -910,11 +914,11 @@
   },
   "last_run": {
     "mode": "evening",
-    "ranAt": "2026-12-17 23:31:05 IST",
+    "ranAt": "2026-12-18 15:36:16 IST",
     "marketHealthy": true,
-    "scanHits": 1033,
+    "scanHits": 1091,
     "uniqueSymbols": 788,
-    "candidatesQualified": 94,
+    "candidatesQualified": 108,
     "queued": 0,
     "closed": 0,
     "openPositions": 0,
